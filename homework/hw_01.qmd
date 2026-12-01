@@ -1,5 +1,5 @@
 ---
-title: "Week 1 Setup Assignment"
+title: "Homework 1: Week 1 Setup"
 date-modified: "today"
 format:
   html:
@@ -76,9 +76,9 @@ Key Info
 :::
 
 ::: blue-cont
-- **Due `{r} setup %>% format("%B %d")` (end of week 1).** Worth 5% of your grade (see [Grading](syllabus.qmd#grading-requirements)).
+- **Due `{r} hw1 %>% format("%B %d")` (end of week 1).** Part of your homework grade (see [Grading](../syllabus.qmd#grading-requirements)). All homework is listed on the [Homework page](../homework.qmd).
 - **Apply for GitHub Education at or before the first lesson,** because approval can take several days.
-- This is the first assignment of the course. It also shows how assignments are set up and submitted.
+- This is the first homework of the course. It also shows how homework is set up and submitted.
 :::
 :::::
 

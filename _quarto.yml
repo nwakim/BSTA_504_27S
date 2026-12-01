@@ -14,8 +14,10 @@ website:
         text: Schedule
       - href: syllabus.qmd
         text: Syllabus
-      - href: setup.qmd
-        text: Week 1 Setup
+      - href: homework.qmd
+        text: Homework
+      - href: project.qmd
+        text: Project
 
 execute:
   freeze: auto

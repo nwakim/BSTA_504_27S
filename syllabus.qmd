@@ -168,7 +168,7 @@ If your only computer is a Chromebook or tablet, you can't run Docker locally. Y
 <!-- TODO: MIMIC-IV demo is still TBD. -->
 All course data is public and free: the [Health and Retirement Study (HRS)](https://hrs.isr.umich.edu/), including the RAND HRS Longitudinal File, [Synthea](https://synthetichealth.github.io/synthea/) synthetic EHR data, the [MIMIC-IV demo](https://physionet.org/content/mimic-iv-demo/), and open-access [PhysioNet](https://physionet.org/) datasets.
 
-You'll download the HRS data yourself. It needs a free HRS account, which you'll register for in the [Week 1 setup assignment](setup.qmd). The other datasets need no account.
+You'll download the HRS data yourself. It needs a free HRS account, which you'll register for in [Homework 1](homework/hw_01.qmd). The other datasets need no account.
 
 ## Grading & Requirements {.sec4}
 
@@ -185,14 +185,15 @@ The grading below is a proposal; the weights are not yet final.
 ::: {style="overflow-x: auto;"}
 | **Course activity** | **Due** | **Weight** | **Details** |
 |:---|:---|:--:|:---|
-| [Week 1 setup assignment](setup.qmd) | `{r} setup %>% format("%m/%d")` | 5% | Accounts, software, and a working Git connection |
-| Weekly lab assignments | Weekly, weeks 2–9 | 45% | One per week, each submitted through GitHub |
-| Project checkpoints | `{r} check1 %>% format("%m/%d")` and `{r} check2 %>% format("%m/%d")` | 15% | Repo setup and data access (week 4); SQL work and first Python steps (week 8) |
-| Final project | `{r} proj %>% format("%m/%d")` | 25% | Reproducible repo, peer rerun, and presentation (`{r} w11d1 %>% format("%m/%d")`, finals week) |
+| [Homework](homework.qmd) (5) | End of weeks 1, 2, 4, 6, and 8 | 40% | Homework 1 is the week 1 setup; the rest practice that week's skills. Each is submitted through GitHub. |
+| [Project checkpoints](project.qmd) (4) | End of weeks 3, 5, 7, and 9 | 20% | Steps toward the final project: team repo and plan, data and environment, SQL cohort, Python analysis |
+| [Final project](project.qmd) | `{r} proj %>% format("%m/%d")` | 30% | Reproducible repo, peer rerun, and presentation (`{r} w11d1 %>% format("%m/%d")`, finals week) |
 | Participation | Ongoing | 10% | In-class work and peer code review |
 :::
 
 Letter grades: A (≥93%), A- (90-92%), B+ (88-89%), B (83-87%), B- (80-82%), C+ (78-79%), C (73-77%), C- (70-72%), D (60-69%), F (\<60%).
+
+Homework is due the weeks there is no project checkpoint, so you have one thing due at the end of each week. See the [Homework page](homework.qmd) for all homework and due dates.
 
 ### Final Project
 
@@ -204,7 +205,7 @@ In teams, you'll build a small analysis of public health data that someone else 
 - Report results in a Quarto document
 - Document any AI tools used and how their output was checked
 
-Before presentations, each team reruns another team's project from GitHub and reports what worked and what didn't. Presentations are in finals week.
+Before presentations, each team reruns another team's project from GitHub and reports what worked and what didn't. Presentations are in finals week. Four checkpoints build toward the project over the quarter; see the [Project page](project.qmd) for what each one covers.
 
 ## Course Policies {.sec2}
 
