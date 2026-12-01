@@ -1,0 +1,117 @@
+---
+title: "Homework 1: Week 1 Setup"
+date-modified: "today"
+format:
+  html:
+    link-external-newwindow: true
+    page-layout: full
+    toc: true
+editor_options:
+  chunk_output_type: console
+---
+
+```{css, echo=FALSE}
+/* ---- BSTA 504 color palette ---- */
+/* Amethyst for the key box, charcoal for tables; pumpkin only for warnings */
+:root {
+  --accent: #7A5590;       /* deep amethyst: headers, sub-headers, key box */
+  --accent-light: #9C7BAC; /* amethyst: borders */
+  --tint: #F4F0F7;         /* light lavender: header and table backgrounds */
+  --neutral: #D9D4DE;      /* soft gray-lavender: borders of neutral boxes */
+  --warn: #C2570F;         /* pumpkin, darker for text: "Never allowed" only */
+  --body: #3E3F3A;
+  --charcoal: #4A4B4B;     /* table headers */
+  --table-stripe: #F4F4F4; /* light gray: alternate table rows */
+  /* Section header colors: add {.sec1} ... {.sec4} after a ## header */
+  --sec1-text: #7A5590; --sec1-tint: #F4F0F7;   /* amethyst / light lavender */
+  --sec2-text: #C2570F; --sec2-tint: #FEF6F4;   /* pumpkin / snow */
+  --sec3-text: #1A73B8; --sec3-tint: #F2F8FC;   /* cool sky / alice blue */
+  --sec4-text: #3F7A3B; --sec4-tint: #F5FAF5;   /* sage / mint cream */
+  --sec-text: var(--sec1-text); --sec-tint: var(--sec1-tint);
+}
+.sec1 { --sec-text: var(--sec1-text); --sec-tint: var(--sec1-tint); }
+.sec2 { --sec-text: var(--sec2-text); --sec-tint: var(--sec2-tint); }
+.sec3 { --sec-text: var(--sec3-text); --sec-tint: var(--sec3-tint); }
+.sec4 { --sec-text: var(--sec4-text); --sec-tint: var(--sec4-tint); }
+.title{ font-size: 40px; color: var(--accent); background-color: #fff; padding: 0px; }
+
+/* Section headers take their section's color; sub-headers, tables, links, and bold text stay the same everywhere */
+section.level2 > h2 { background-color: var(--sec-tint); color: var(--sec-text); padding: 0.45em 0.8em;
+  border-radius: 10px; border-bottom: none; margin-top: 2.5rem; font-weight: 700; }
+section.level3 > h3 { color: #212529; margin-top: 1.75rem; font-weight: 600; }
+section.level4 > h4 { color: var(--body); margin-top: 1.25rem; }
+.lead { font-size: 1.15em; }
+
+main table thead th { background-color: var(--charcoal) !important; color: white !important; border-bottom: none; }
+main table tbody tr:nth-child(even) { background-color: var(--table-stripe); }
+
+.yes, .no { display: inline-block; min-width: 3em; padding: 0.1em 0.6em; border-radius: 999px;
+  color: white; font-weight: 600; font-size: 0.9em; }
+.yes { background-color: var(--accent); }
+.no  { background-color: var(--warn); }
+
+main blockquote { background-color: var(--tint); border-left: 6px solid var(--accent-light);
+  padding: 0.75em 1em; border-radius: 0 10px 10px 0; color: black; }
+
+/* Boxes: ::::: blue (key info) / warm and accent (neutral notes) / stop (warnings) */
+.blue   { --box: var(--accent);  --box-bg: var(--accent); --box-fg: white; }
+.warm, .accent { --box: var(--neutral); --box-bg: var(--tint); --box-fg: var(--accent); }
+.stop   { --box: var(--warn);    --box-bg: var(--warn);   --box-fg: white; }
+.blue, .warm, .accent, .stop { margin: 1em 0; border: 2px solid var(--box); border-radius: 10px; overflow: hidden; }
+.blue-ttl, .warm-ttl, .accent-ttl, .stop-ttl { padding: 5px 15px 0.1em 15px; color: var(--box-fg);
+  background-color: var(--box-bg); font-weight: 600; font-size: 1em; }
+.blue-ttl p, .warm-ttl p, .accent-ttl p, .stop-ttl p { margin: 0 0 4px 0; }
+.blue-cont, .warm-cont, .accent-cont, .stop-cont { padding: 8px 15px 2px 15px; color: black;
+  background-color: white; }
+```
+
+```{r setup, include=FALSE}
+library(here)
+source(here("class_dates.R"))
+```
+
+::::: blue
+::: blue-ttl
+Key Info
+:::
+
+::: blue-cont
+- **Due `{r} hw1 %>% format("%B %d")` (end of week 1).** Part of your homework grade (see [Grading](../syllabus.qmd#grading-requirements)). All homework is listed on the [Homework page](../homework.qmd).
+- **Apply for GitHub Education at or before the first lesson,** because approval can take several days.
+- This is the first homework of the course. It also shows how homework is set up and submitted.
+:::
+:::::
+
+## Accounts {.sec1}
+
+1.  Create a GitHub account (or use an existing one) with a professional username, and add your school email.
+2.  Apply for [GitHub Education](https://education.github.com/students) with your school email and proof of enrollment.
+3.  Once approved, activate Copilot Student from your GitHub Education benefits page.
+4.  Register for a free account on the [HRS website](https://hrs.isr.umich.edu/) so you can download the HRS public data. Use your school email.
+
+## Software {.sec3}
+
+5.  Install R, Positron or RStudio, Quarto, and Git.
+6.  Install Python with uv or Miniforge.
+7.  Confirm your laptop can run Docker Desktop (Windows 10/11 or a recent macOS). Don't install it until week 3.
+
+## Connect and test {.sec4}
+
+8.  Connect Git to GitHub from R with `usethis::use_git_config()`, `usethis::create_github_token()`, and `gitcreds::gitcreds_set()`.
+9.  Run `usethis::git_sitrep()` and check that it reports no problems.
+10. Launch a GitHub Codespace, open its terminal, and run `ls`.
+
+::::: accent
+::: accent-ttl
+Submit
+:::
+
+::: accent-cont
+- Your GitHub username
+- Confirmation that you've registered for an HRS account
+- A screenshot of your GitHub Education approval (or pending status)
+- The output of `usethis::git_sitrep()`
+- Your operating system
+- Any step that didn't work
+:::
+:::::
