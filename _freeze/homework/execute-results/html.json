@@ -1,0 +1,15 @@
+{
+  "hash": "71504263a4421ec6b463ac685cbc7000",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"Homework\"\ndate-modified: \"today\"\nformat:\n  html:\n    link-external-newwindow: true\n    page-layout: full\n    toc: false\neditor_options:\n  chunk_output_type: console\n---\n\n\n::: {.cell}\n<style type=\"text/css\">\n/* ---- BSTA 504 color palette ---- */\n:root {\n  --amethyst-deep: #7A5590;\n  --pumpkin: #FF7F2D;  --pumpkin-text: #C2570F;  --snow: #FEF6F4;\n  --charcoal: #4A4B4B;\n}\n.title{ font-size: 30px; color: var(--amethyst-deep); background-color: #fff; padding: 0px; }\n\nsection.level2 > h2 { background-color: var(--pumpkin-text); color: white; padding: 0.45em 0.8em;\n  border-radius: 10px; border-bottom: none; margin-top: 2rem; }\n\n/* ---- Homework table ---- */\n.hw { overflow-x: auto; }\n.hw table thead th { background-color: var(--charcoal); color: white; border-bottom: none; }\n.hw table tbody tr:nth-child(even) { background-color: var(--snow); }\n.hw table td { vertical-align: middle; }\n.hw table td:nth-child(2), .hw table th:nth-child(2),\n.hw table td:nth-child(3), .hw table th:nth-child(3) { text-align: center; }\n.hw table td:nth-child(2) { font-weight: 700; color: var(--pumpkin-text); }\n.hw table td:first-child a { color: var(--pumpkin-text); font-weight: 700; }\n</style>\n:::\n\n\n\n\nHomework is due at the end of the weeks that don't have a [project checkpoint](project.qmd), so you have one thing due each week. Each homework practices that week's skills and is submitted through GitHub. Together, homework is 40% of your grade (see [Grading](syllabus.qmd#grading-requirements)).\n\n## Homework\n\n::: hw\n| Homework | Due Date | Lessons covered | Topics |\n|:---|:---|:---|:---|\n| [Homework 1](homework/hw_01.qmd) | 04/04 | Week 1 | Week 1 setup: accounts (GitHub, GitHub Education, HRS), software, and a working Git connection |\n| Homework 2 | 04/11 | Week 2 | The Unix command line and remote computing, Git basics |\n| Homework 3 | 04/25 | Weeks 3–4 | Collaborating on GitHub, renv and Docker, AI coding assistants and agents |\n| Homework 4 | 05/09 | Weeks 5–6 | Relational data, SQL queries, joins and aggregation, advanced SQL |\n| Homework 5 | 05/23 | Weeks 7–8 | SQL from R and larger-than-memory data, Python fundamentals, data frames in Python |\n:::\n\nHomework 2 to 5 instructions will be posted here.\n",
+    "supporting": [],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
