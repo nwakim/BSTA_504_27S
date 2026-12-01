@@ -1,0 +1,107 @@
+---
+title: "Project Central"
+date-modified: "today"
+format:
+  html:
+    link-external-newwindow: true
+    page-layout: full
+    toc: false
+editor_options:
+  chunk_output_type: console
+---
+
+```{css, echo=FALSE}
+/* ---- BSTA 504 color palette ---- */
+:root {
+  --amethyst-deep: #7A5590;
+  --sage: #7CB078;  --sage-text: #3F7A3B;  --mint: #F5FAF5;
+  --charcoal: #4A4B4B;
+}
+.title{ font-size: 30px; color: var(--amethyst-deep); background-color: #fff; padding: 0px; }
+
+section.level2 > h2 { background-color: var(--sec, var(--sage-text)); color: white; padding: 0.45em 0.8em;
+  border-radius: 10px; border-bottom: none; margin-top: 2rem; }
+.sec-amethyst { --sec: var(--amethyst-deep); }
+section.level2 p strong { color: var(--sec, var(--sage-text)); }
+
+/* ---- Timeline: Checkpoint 1 -> ... -> Presentations ---- */
+.timeline { display: flex; flex-wrap: wrap; gap: 0.5rem 1.75rem; margin: 0.5rem 0 1.5rem 0; }
+.step { position: relative; flex: 1 1 110px; background-color: white; color: var(--sage-text);
+  border: 2px solid var(--sage-text); border-radius: 12px; padding: 0.6rem 0.8rem; text-align: center; }
+.step p { margin: 0; }
+.step a { color: var(--sage-text) !important; font-weight: 700; font-size: 1.1rem; text-decoration: none; }
+.step a:hover { text-decoration: underline; }
+.step .when { display: block; font-size: 0.9rem; color: #495057; }
+.step:not(:last-child)::after { content: "\279C"; position: absolute; right: -1.45rem; top: 50%;
+  transform: translateY(-50%); color: #ADB5BD; font-size: 1.2rem; }
+
+/* ---- Checkpoints table ---- */
+.checks { overflow-x: auto; }
+.checks table thead th { background-color: var(--charcoal); color: white; border-bottom: none; }
+.checks table tbody tr:nth-child(even) { background-color: var(--mint); }
+.checks table td { vertical-align: middle; }
+.checks table td:nth-child(2), .checks table th:nth-child(2) { text-align: center; }
+.checks table td:nth-child(2) { font-weight: 700; color: var(--sage-text); }
+```
+
+```{r setup, include=FALSE}
+library(here)
+source(here("class_dates.R"))
+```
+
+:::::::::: timeline
+::: step
+[Checkpoint 1](#checkpoints) [`r check1 %>% format("%m/%d")`]{.when}
+:::
+
+::: step
+[Checkpoint 2](#checkpoints) [`r check2 %>% format("%m/%d")`]{.when}
+:::
+
+::: step
+[Checkpoint 3](#checkpoints) [`r check3 %>% format("%m/%d")`]{.when}
+:::
+
+::: step
+[Checkpoint 4](#checkpoints) [`r check4 %>% format("%m/%d")`]{.when}
+:::
+
+::: step
+[Final Project](#final-project) [`r proj %>% format("%m/%d")`]{.when}
+:::
+
+::: step
+[Presentations](#final-project) [`r w11d1 %>% format("%m/%d")`]{.when}
+:::
+::::::::::
+
+## Checkpoints {#checkpoints}
+
+The four checkpoints build the final project over the quarter instead of all at the end. Each one is due at the end of a week without homework. **If you get feedback on a checkpoint, fix it for the next checkpoint and the final project.** Together, the checkpoints are 20% of your grade.
+
+::: checks
+| Checkpoint | Due Date | Builds on | Topics |
+|:---|:---|:---|:---|
+| Checkpoint 1 | `r check1 %>% format("%m/%d")` | Weeks 1–3 | Form your team, set up a shared GitHub repo with a README and folder structure, and plan your question and data |
+| Checkpoint 2 | `r check2 %>% format("%m/%d")` | Weeks 3–5 | Get your data, lock packages with renv, and start your database tables |
+| Checkpoint 3 | `r check3 %>% format("%m/%d")` | Weeks 5–7 | Build your analysis cohort with SQL |
+| Checkpoint 4 | `r check4 %>% format("%m/%d")` | Weeks 7–9 | Wrangle, summarize, and plot your data in Python |
+:::
+
+Checkpoint instructions will be posted here.
+
+## Final Project {#final-project .sec-amethyst}
+
+**The final project is due `r proj %>% format("%m/%d")`, and presentations are `r w11d1 %>% format("%B %d")` (finals week).** It is 30% of your grade.
+
+In teams, you'll build a small analysis of public health data that someone else can rerun from scratch. The project must:
+
+- Live in a GitHub repository with a README, a clear folder structure, and a history of commits from every team member
+- Lock its R packages with renv and run inside a Docker container
+- Get its data with SQL, Python, or both
+- Report results in a Quarto document
+- Document any AI tools used and how their output was checked
+
+Before presentations, each team reruns another team's project from GitHub and reports what worked and what didn't.
+
+Final project instructions will be posted here.
