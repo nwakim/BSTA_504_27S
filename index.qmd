@@ -139,7 +139,7 @@ This course introduces the ideas, practices, and applications of health data sci
 
 [{{< iconify fa6-solid calendar-days size=24px >}}]{.icon} Two lessons a week
 
-[{{< iconify fa6-solid calendar size=24px >}}]{.icon} `{r} w1d1 %>% format("%m/%d")` - `{r} w10d2 %>% format("%m/%d")`
+[{{< iconify fa6-solid calendar size=24px >}}]{.icon} `{r} w1d1 %>% format("%m/%d")` - `{r} w11d1 %>% format("%m/%d")`
 
 [{{< iconify icon-park-solid time size=24px >}}]{.icon} 3 hours of class time per week
 

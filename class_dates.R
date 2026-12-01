@@ -12,6 +12,7 @@ cal_dates = seq(from = first_day, to = last_day, by = "day")
 
 # Two lessons a week: lesson 1 on day 1 of the week, lesson 2 on day 3
 # Weekly labs are due at the end of the week (day 7)
+# Week 7, day 1 is a catch-up / flex day; week 10, day 1 is Memorial Day (no class)
 
 ## Week 1 dates
 w1d1 = cal_dates[1]
@@ -61,6 +62,10 @@ w9d2 = cal_dates[59]
 lab8 = cal_dates[63]
 
 ## Week 10 dates
-w10d1 = cal_dates[64]
+w10d1 = cal_dates[64]   # Memorial Day: no class
 w10d2 = cal_dates[66]
 proj = cal_dates[70]
+
+## Week 11 dates (finals week)
+w11d1 = cal_dates[71]   # Project presentations
+w11d2 = cal_dates[73]
