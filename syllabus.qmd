@@ -168,7 +168,7 @@ If your only computer is a Chromebook or tablet, you can't run Docker locally. Y
 <!-- TODO: MIMIC-IV demo is still TBD. -->
 All course data is public and free: the [Health and Retirement Study (HRS)](https://hrs.isr.umich.edu/), including the RAND HRS Longitudinal File, [Synthea](https://synthetichealth.github.io/synthea/) synthetic EHR data, the [MIMIC-IV demo](https://physionet.org/content/mimic-iv-demo/), and open-access [PhysioNet](https://physionet.org/) datasets.
 
-You'll download the HRS data yourself. It needs a free HRS account, which you'll register for in the [Week 1 setup assignment](#week-1-setup-assignment). The other datasets need no account.
+You'll download the HRS data yourself. It needs a free HRS account, which you'll register for in the [Week 1 setup assignment](setup.qmd). The other datasets need no account.
 
 ## Grading & Requirements {.sec4}
 
@@ -185,7 +185,7 @@ The grading below is a proposal; the weights are not yet final.
 ::: {style="overflow-x: auto;"}
 | **Course activity** | **Due** | **Weight** | **Details** |
 |:---|:---|:--:|:---|
-| Week 1 setup assignment | `{r} setup %>% format("%m/%d")` | 5% | Accounts, software, and a working Git connection |
+| [Week 1 setup assignment](setup.qmd) | `{r} setup %>% format("%m/%d")` | 5% | Accounts, software, and a working Git connection |
 | Weekly lab assignments | Weekly, weeks 2–9 | 45% | One per week, each submitted through GitHub |
 | Project checkpoints | `{r} check1 %>% format("%m/%d")` and `{r} check2 %>% format("%m/%d")` | 15% | Repo setup and data access (week 4); SQL work and first Python steps (week 8) |
 | Final project | `{r} proj %>% format("%m/%d")` | 25% | Reproducible repo, peer rerun, and presentation (`{r} w11d1 %>% format("%m/%d")`, finals week) |
@@ -205,46 +205,6 @@ In teams, you'll build a small analysis of public health data that someone else 
 - Document any AI tools used and how their output was checked
 
 Before presentations, each team reruns another team's project from GitHub and reports what worked and what didn't. Presentations are in finals week.
-
-## Week 1 Setup Assignment {#week-1-setup-assignment .sec1}
-
-This is the first assignment of the course. It also shows how assignments are set up and submitted.
-
-**Due `{r} setup %>% format("%B %d")` (end of week 1).** Apply for GitHub Education at or before the first lesson, because approval can take several days.
-
-### Accounts
-
-1.  Create a GitHub account (or use an existing one) with a professional username, and add your school email.
-2.  Apply for [GitHub Education](https://education.github.com/students) with your school email and proof of enrollment.
-3.  Once approved, activate Copilot Student from your GitHub Education benefits page.
-4.  Register for a free account on the [HRS website](https://hrs.isr.umich.edu/) so you can download the HRS public data. Use your school email.
-
-### Software
-
-5.  Install R, Positron or RStudio, Quarto, and Git.
-6.  Install Python with uv or Miniforge.
-7.  Confirm your laptop can run Docker Desktop (Windows 10/11 or a recent macOS). Don't install it until week 3.
-
-### Connect and test
-
-8.  Connect Git to GitHub from R with `usethis::use_git_config()`, `usethis::create_github_token()`, and `gitcreds::gitcreds_set()`.
-9.  Run `usethis::git_sitrep()` and check that it reports no problems.
-10. Launch a GitHub Codespace, open its terminal, and run `ls`.
-
-::::: accent
-::: accent-ttl
-Submit
-:::
-
-::: accent-cont
-- Your GitHub username
-- Confirmation that you've registered for an HRS account
-- A screenshot of your GitHub Education approval (or pending status)
-- The output of `usethis::git_sitrep()`
-- Your operating system
-- Any step that didn't work
-:::
-:::::
 
 ## Course Policies {.sec2}
 
